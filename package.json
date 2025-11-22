@@ -1,5 +1,8 @@
 {
   "dependencies": {
     "expo-router": "^6.0.15"
+  },
+  "scripts": {
+    "start": "node index.js"
   }
 }
