@@ -1,0 +1,38 @@
+{
+  "include": [
+    "**/*.{ts,tsx,js,jsx}",
+    "**/.server/**/*",
+    "**/.client/**/*",
+    ".react-router/types/**/*",
+    "./src/global.d.ts"
+  ],
+  "compilerOptions": {
+    /* ✅ Language & Environment */
+    "target": "ES2022",                // Modern JS output
+    "module": "ES2022",                // ES modules
+    "lib": ["DOM", "DOM.Iterable", "ES2015", "ES2022", "ESNext"], 
+    "types": ["node", "vite/client"],  // Node + Vite globals
+
+    /* ✅ Module Resolution */
+    "moduleResolution": "bundler",     // Vite/modern bundlers
+    "baseUrl": ".",                    // Root for paths
+    "paths": {
+      "@/*": ["./src/*"]               // Shortcut imports
+    },
+    "rootDirs": [".", "./.react-router/types"],
+
+    /* ✅ React */
+    "jsx": "react-jsx",                // React 17+ JSX transform
+
+    /* ✅ Interop & Syntax */
+    "esModuleInterop": true,           // CommonJS interop
+    "verbatimModuleSyntax": true,      // Keep import/export syntax
+
+    /* ✅ Build Behavior */
+    "noEmit": true,                    // Don’t output JS files
+    "resolveJsonModule": true,         // Allow importing JSON
+    "skipLibCheck": true,              // Faster builds
+    "strict": true,                    // Enable strict type-checking
+    "allowJs": true                    // Allow JS/JSX files in typechecking
+  }
+}

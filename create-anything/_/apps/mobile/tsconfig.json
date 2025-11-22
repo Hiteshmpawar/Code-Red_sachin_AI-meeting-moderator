@@ -1,0 +1,32 @@
+{
+  "extends": "./node_modules/expo/tsconfig.base.json",
+  "compilerOptions": {
+    /* ✅ Type Safety */
+    "strict": true,
+
+    /* ✅ Path Aliases */
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+
+    /* ✅ Language & Environment */
+    "target": "ES2022",
+    "module": "ES2022",
+    "lib": ["DOM", "DOM.Iterable", "ES2015", "ES2022", "ESNext"],
+
+    /* ✅ Types for Node */
+    "types": ["node"],
+
+    /* ✅ Interop & Syntax */
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts",
+    "nativewind-env.d.ts"
+  ]
+}
